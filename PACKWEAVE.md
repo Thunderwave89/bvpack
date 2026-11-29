@@ -1,11 +1,12 @@
 # BVPack
 
-**Minecraft 1.21.1 · NeoForge 21.1.264**, 133 mods
+**Minecraft 1.21.1 · NeoForge 21.1.264**, 134 mods
 
 ## Contents
 
 - [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.12-neoforge-1.21`
 - [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.6-neoforge-1.21`
+- [Abundant Atmosphere](https://modrinth.com/project/abundant-atmosphere) `1.21.1-2.0.0-beta2.1`
 - [All Tutta's Needs](https://modrinth.com/project/alltuttasneeds) `3.4.0`
 - [Almanac](https://modrinth.com/project/almanac) `1.26.10.3`
 - [Ambient Environment](https://modrinth.com/project/ambient-environment) `18.0.0.2`
