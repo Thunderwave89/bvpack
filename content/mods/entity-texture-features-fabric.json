@@ -1,0 +1,24 @@
+{
+  "name": "[ETF] Entity Texture Features - [Fabric & Forge]",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "568563",
+      "slug": "entity-texture-features-fabric",
+      "versionId": "9883831",
+      "versionNumber": "7.2.8-neoforge-1.21",
+      "filename": "entity_texture_features-7.2.8-1.21-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9883/831/entity_texture_features-7.2.8-1.21-neoforge.jar",
+      "sha1": "f783bb7fee47232bf71c1e47537b3918cb8ee65d",
+      "fileSize": 818036
+    }
+  },
+  "dependents": [
+    "844662"
+  ],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

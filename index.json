@@ -189,8 +189,16 @@
       "sha1": "69239db57eac7f3a32b898a422d9d45cf6acaafc"
     },
     {
+      "path": "content/mods/entity-model-features-2.json",
+      "sha1": "299a6144fd5a9464e86323566943990a29c8b936"
+    },
+    {
       "path": "content/mods/entity-model-features.json",
-      "sha1": "1488836cdbfc86166372affea070a11858c526c4"
+      "sha1": "23e32185466c91ae140963cde91c190568da5f5b"
+    },
+    {
+      "path": "content/mods/entity-texture-features-fabric.json",
+      "sha1": "36e7ff5f21d4cb43287672ad6eac19a58c267edc"
     },
     {
       "path": "content/mods/entityculling.json",

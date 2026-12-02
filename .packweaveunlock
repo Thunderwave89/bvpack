@@ -10,3 +10,22 @@
 # !config/somemod.toml#client.debug
 options.txt
 servers.dat
+.mixin.out/
+.ip_aeronautics/
+config/
+data/
+debug/
+defaultconfigs/
+downloads/
+dynamic-data-pack-cache/
+dynamic-resource-pack-cache/
+easy_npc/
+etched-sounds/
+figura/
+immersive_paintings_cache/
+journeymap/
+resourcepacks/
+saves/
+shaderpacks/
+command_history.txt
+icon.png
