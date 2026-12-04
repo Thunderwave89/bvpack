@@ -277,6 +277,10 @@
       "sha1": "ca24c51ef2dbc778feaa1a7afb16612a3151b224"
     },
     {
+      "path": "content/mods/invseemod.json",
+      "sha1": "0fccc4e99a8de2df89aca78552075215a95b8e52"
+    },
+    {
       "path": "content/mods/iris-flw-compat.json",
       "sha1": "7e93ce5762d277abc71b5a95f9b2854c8c2d5184"
     },
@@ -539,6 +543,14 @@
     {
       "path": "content/mods/windswept.json",
       "sha1": "c933b84c2afb74a93c900dc4e8102007a6592eb5"
+    },
+    {
+      "path": "content/mods/worldedit.json",
+      "sha1": "50d94b06fb277ffc0b946515fc5da0fdcfd8b1d6"
+    },
+    {
+      "path": "content/mods/worldeditcui-forge.json",
+      "sha1": "2cc64caa2e174d6469c7e855b14a50c3ba4a14cb"
     },
     {
       "path": "content/mods/yacl.json",

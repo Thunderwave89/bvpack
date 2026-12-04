@@ -1,0 +1,23 @@
+{
+  "name": "InvSee",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "javU3y9N",
+      "slug": "invseemod",
+      "versionId": "NBUnmAA5",
+      "versionNumber": "1.2.3",
+      "filename": "invsee-neoforge-1.21.1-1.2.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/javU3y9N/versions/NBUnmAA5/invsee-neoforge-1.21.1-1.2.3.jar",
+      "sha1": "22174f8f3b542b607a36e1fbeb3408d74e03cf6d",
+      "sha512": "45abb05eb6bc22f336e6810f5a558d15f7046f9d7b081527dff8c50eda8d206da723d4dd82a1061f7d0cf280cf19627ef7553ee814f9dec2997508a5b85ebffc",
+      "fileSize": 60046
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

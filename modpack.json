@@ -1,6 +1,6 @@
 {
   "name": "BVPack",
-  "version": "6.4.1",
+  "version": "6.4.3",
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
