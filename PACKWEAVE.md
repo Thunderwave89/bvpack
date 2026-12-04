@@ -1,6 +1,6 @@
 # BVPack
 
-**Minecraft 1.21.1 · NeoForge 21.1.264**, 137 mods (2 dependencies)
+**Minecraft 1.21.1 · NeoForge 21.1.264**, 136 mods (2 dependencies)
 
 ## Contents
 
@@ -15,7 +15,6 @@
 - [Architect's Palette](https://modrinth.com/project/architects-palette) `1.4.0-beta.5N`
 - [Architectury API](https://modrinth.com/project/architectury-api) `13.0.11+neoforge`
 - [Atmospheric](https://modrinth.com/project/atmospheric) `7.0.1`
-- [Axiom](https://modrinth.com/project/axiom) `5.4.2`
 - [Better Cloud Shadows](https://modrinth.com/project/better-cloud-shadows) `1.4.2-1.21.1-neoforge`
 - [Biolith](https://modrinth.com/project/biolith) `3.0.14`
 - [Blueprint](https://modrinth.com/project/blueprint) `8.2.0`

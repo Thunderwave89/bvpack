@@ -29,3 +29,10 @@ saves/
 shaderpacks/
 command_history.txt
 icon.png
+!config/cloud_tweaks/
+!config/smoothskies.json
+!config/cloud_configs.json
+!config/better_cloud_shadows.json
+!config/simplefog.json
+!config/livingwind-common.toml
+!config/livingwind-client.toml

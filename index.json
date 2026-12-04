@@ -57,10 +57,6 @@
       "sha1": "ec5ed8229160fdc2d687d90fa469b68fa876c778"
     },
     {
-      "path": "content/mods/axiom.json",
-      "sha1": "4f622fb7a9a29b4893f0455b647673f6a73e1c98"
-    },
-    {
       "path": "content/mods/better-cloud-shadows.json",
       "sha1": "ca029e564e5e67ad199de8a11c9bec216f929f37"
     },
@@ -3703,6 +3699,10 @@
     {
       "path": "overrides/journeymap/server/6.0/journeymap.server.minecraft~the_nether.config",
       "sha1": "d34db5037e240827d31cdefbad4021c04b3cc1b9"
+    },
+    {
+      "path": "overrides/mods/Axiom-6.1.5-for-MC1.21.1.jar",
+      "sha1": "450919d97afac784962376364ebb19f13fa90343"
     },
     {
       "path": "overrides/mods/BrewinAndChewin-neoforge-5.0.0-PATREONPREVIEW1-1.21.1).jar",
