@@ -65,8 +65,12 @@
       "sha1": "f4535d9b69ff7d787c67e9fd169e5d6cb9ffaae9"
     },
     {
+      "path": "content/mods/blueprint-2.json",
+      "sha1": "5906632a34337e17070d04ef562bc82d7ebfa95b"
+    },
+    {
       "path": "content/mods/blueprint.json",
-      "sha1": "ac85cacaa13186401ee78a97700a4b2f5491a080"
+      "sha1": "8326f6b8b1e663fafa5f00cf5a221375ce4360ac"
     },
     {
       "path": "content/mods/brick-and-mortar.json",
@@ -235,10 +239,6 @@
     {
       "path": "content/mods/ferrite-core.json",
       "sha1": "29f87c9a4280abe96b7c7266488d2d4cf323be15"
-    },
-    {
-      "path": "content/mods/figura.json",
-      "sha1": "1627ef0a53c8e17a01bb5ec9c8e595edd86ffed8"
     },
     {
       "path": "content/mods/forgified-fabric-api.json",
