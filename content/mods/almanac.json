@@ -20,6 +20,6 @@
   "dependents": [
     "vE2FN5qn"
   ],
-  "clientSide": "unsupported",
-  "serverSide": "required"
+  "clientSide": "optional",
+  "serverSide": "optional"
 }

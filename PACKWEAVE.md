@@ -1,6 +1,6 @@
 # BVPack
 
-**Minecraft 1.21.1 · NeoForge 21.1.264**, 135 mods (3 dependencies)
+**Minecraft 1.21.1 · NeoForge 21.1.264**, 137 mods (3 dependencies)
 
 ## Contents
 
@@ -74,7 +74,7 @@
 - [Kotlin for Forge](https://modrinth.com/project/kotlin-for-forge) `5.12.0`
 - [Let Me Despawn](https://modrinth.com/project/lmd) `1.26.10.2`
 - [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
-- [Living Wind](https://www.curseforge.com/projects/1743716) `v1.3.6 - [NeoForge 1.21.1]`
+- [Living Wind](https://www.curseforge.com/projects/1743716) `v1.5.1 - [NeoForge 1.21.1]`
 - [Lodestone](https://modrinth.com/project/lodestonelib) `1.8.2`
 - [Longer Chat History](https://modrinth.com/project/longer-chat-history) `1.7`
 - [Mannequins](https://modrinth.com/project/mannequins) `3.0.0-rc.1`
@@ -84,6 +84,7 @@
 - [MixinTrace Reforged](https://modrinth.com/project/mixintrace-reforged) `neoforge-1.21.1-1.0.0`
 - [Moderner Beta](https://modrinth.com/project/moderner-beta) `5.0.0-alpha.4+1.21.1-neoforge`
 - [Moonlight Lib](https://modrinth.com/project/moonlight) `1.21.1-3.8.3`
+- [NexusLib](https://modrinth.com/project/nexuslib) `1.2.3`
 - [Nirvana](https://modrinth.com/project/nirvana-mod) `2.0.11`
 - [No Man's Land](https://modrinth.com/project/no-mans-land) `1.6.3`
 - [No More Pillager Outposts](https://modrinth.com/project/no-more-pillager-outposts) `1.0.2+mod`
@@ -119,6 +120,7 @@
 - [Sodium Shadowy Path Blocks (SSPB)](https://modrinth.com/project/sodium-shadowy-path-blocks) `4.1.0-neoforge`
 - [Sound Physics: Aeronautics](https://modrinth.com/project/sound-physics-aeronautics) `2.0.1`
 - [Stohun's Vanity Collection](https://modrinth.com/project/stohuns-vanity-collection) `1.0.0`
+- [Subterrous](https://modrinth.com/project/subterrous) `1.0.2`
 - [Superflat World No Slimes](https://modrinth.com/project/superflat-world-no-slimes) `1.21.1-3.7-fabric+forge+neo`
 - [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.0.0`
 - [Supplementaries Squared](https://modrinth.com/project/supplementaries-squared) `1.21-1.2.18`

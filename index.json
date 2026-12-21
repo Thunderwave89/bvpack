@@ -14,7 +14,7 @@
     },
     {
       "path": "content/mods/1743716.json",
-      "sha1": "068454f4925930840698a185a7825241c21889ec"
+      "sha1": "4f840ddaf4c764d37303604631dc758ea0b57325"
     },
     {
       "path": "content/mods/543610.json",
@@ -30,7 +30,7 @@
     },
     {
       "path": "content/mods/almanac.json",
-      "sha1": "e46458c51b0a88457df84ea29180fb46da329349"
+      "sha1": "d968ae63d6dfe575cfa8df860cfef0d872cb5aa9"
     },
     {
       "path": "content/mods/ambient-environment.json",
@@ -62,7 +62,7 @@
     },
     {
       "path": "content/mods/biolith.json",
-      "sha1": "f4535d9b69ff7d787c67e9fd169e5d6cb9ffaae9"
+      "sha1": "48acec6500df584fc4a4ad164517a882e376a0ba"
     },
     {
       "path": "content/mods/blueprint-2.json",
@@ -306,7 +306,7 @@
     },
     {
       "path": "content/mods/lmd.json",
-      "sha1": "8974e7e4cc9c6a5a9aacea776461b05f632e9669"
+      "sha1": "bde12a39505d46af7469fe4f4500a0ef933d0cb3"
     },
     {
       "path": "content/mods/lodestonelib.json",
@@ -343,6 +343,10 @@
     {
       "path": "content/mods/moonlight.json",
       "sha1": "f90df78c4d4d592d70e39997eb7d8587ef52d467"
+    },
+    {
+      "path": "content/mods/nexuslib.json",
+      "sha1": "664e0f1cee2f40186d2b3f6720812268356282a5"
     },
     {
       "path": "content/mods/nirvana-mod.json",
@@ -475,6 +479,10 @@
     {
       "path": "content/mods/stohuns-vanity-collection.json",
       "sha1": "ccd9065f0b35c21e9744d517e87ab0194a262ba6"
+    },
+    {
+      "path": "content/mods/subterrous.json",
+      "sha1": "03586c463d40da986fc200a561313148d9e607d5"
     },
     {
       "path": "content/mods/superflat-world-no-slimes.json",
