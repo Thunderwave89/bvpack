@@ -477,6 +477,10 @@
       "sha1": "cdc615895ec34dba8c08c2ce8f066e0c23e2cb6a"
     },
     {
+      "path": "content/mods/species.json",
+      "sha1": "dc7eebcc9e6729a43edd5554ed772d6277a8bad1"
+    },
+    {
       "path": "content/mods/stohuns-vanity-collection.json",
       "sha1": "ccd9065f0b35c21e9744d517e87ab0194a262ba6"
     },

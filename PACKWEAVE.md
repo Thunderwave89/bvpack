@@ -1,6 +1,6 @@
 # BVPack
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 137 mods (3 dependencies)
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 138 mods (3 dependencies)
 
 ## Contents
 
@@ -119,6 +119,7 @@
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`
 - [Sodium Shadowy Path Blocks (SSPB)](https://modrinth.com/project/sodium-shadowy-path-blocks) `4.1.0-neoforge`
 - [Sound Physics: Aeronautics](https://modrinth.com/project/sound-physics-aeronautics) `2.0.1`
+- [Species](https://modrinth.com/project/species) `4.1`
 - [Stohun's Vanity Collection](https://modrinth.com/project/stohuns-vanity-collection) `1.0.0`
 - [Subterrous](https://modrinth.com/project/subterrous) `1.0.2`
 - [Superflat World No Slimes](https://modrinth.com/project/superflat-world-no-slimes) `1.21.1-3.7-fabric+forge+neo`
