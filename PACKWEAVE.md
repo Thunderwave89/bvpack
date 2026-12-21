@@ -1,6 +1,6 @@
 # BVPack
 
-**Minecraft 1.21.1 · NeoForge 21.1.264**, 137 mods (3 dependencies)
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 137 mods (3 dependencies)
 
 ## Contents
 
