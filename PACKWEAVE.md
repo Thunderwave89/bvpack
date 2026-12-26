@@ -46,6 +46,7 @@
 - [Easy NPC: Core](https://modrinth.com/project/easy-npc-core) `7.20.0`
 - [Effortless Structure](https://modrinth.com/project/effortless) `3.4.0`
 - [EMF Compat: Core](https://modrinth.com/project/emf-compat-core) `2.4.0`
+- [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
 - [Enderscape](https://modrinth.com/project/enderscape) `1.0.9`
 - [Entity Culling](https://modrinth.com/project/entityculling) `1.11.3`
 - [Environmental](https://modrinth.com/project/environmental) `5.0.1`
@@ -100,7 +101,6 @@
 - [Reconnectible Chains](https://modrinth.com/project/reconnectible-chains) `2.6.0+1.21.1-neoforge`
 - [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) `mc1.21.1-2.2.4+neoforge`
 - [Refield](https://modrinth.com/project/refield) `1.1.1-1.21.1-neoforge`
-- [Roughly Enough Items (REI)](https://modrinth.com/project/rei) `16.0.799+neoforge`
 - [Sable](https://modrinth.com/project/sable) `2.0.6+mc1.21.1`
 - [Sable: Cool Rain](https://modrinth.com/project/sable-cool-rain) `1.0.1+1.21.1+neoforge`
 - [Sable: Ragdolls](https://modrinth.com/project/sable-ragdolls) `0.7.5`

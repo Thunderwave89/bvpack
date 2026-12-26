@@ -50,7 +50,7 @@
     },
     {
       "path": "content/mods/architectury-api.json",
-      "sha1": "34dcc810a2ac2ff720c743eb1a6390e7a45c38ee"
+      "sha1": "4c94aa358dc730c1d7af2e97122b2de01b60777c"
     },
     {
       "path": "content/mods/atmospheric.json",
@@ -90,7 +90,7 @@
     },
     {
       "path": "content/mods/cloth-config.json",
-      "sha1": "83da30f6d7ef3c6c71d17058e94aeaa7255def95"
+      "sha1": "c129cf979bc567c9eaad5f5126b6217b8c65a358"
     },
     {
       "path": "content/mods/cloud_tweaks.json",
@@ -183,6 +183,10 @@
     {
       "path": "content/mods/emf-compat-core.json",
       "sha1": "2c1d5b1666932523adad89b82c579e8296bf89ad"
+    },
+    {
+      "path": "content/mods/emi.json",
+      "sha1": "259f966d71f5133c24022fdadb48906ee84955aa"
     },
     {
       "path": "content/mods/enderscape.json",
@@ -407,10 +411,6 @@
     {
       "path": "content/mods/refield.json",
       "sha1": "495baf65af9b867b54760808b8cb32ac8b2a73e5"
-    },
-    {
-      "path": "content/mods/rei.json",
-      "sha1": "cd5958c2effa76c1fa9546577fa0c862aa1f1412"
     },
     {
       "path": "content/mods/sable-cool-rain.json",
